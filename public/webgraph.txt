@@ -7,5 +7,6 @@
 - [OM Media Shop](https://media.theopenmachine.net/): Media shop of the Open Machine #philosophy #writing #media
 - [Webgraphs](https://webgraphs.net): P2P Curation and Discovery for the Open Web
 - [Crops Circle](https://crops-circle.tech): It's time to get out
+- [Economic Space Agency](https://ecsa.io/): Distributing economic agency #systems
 
 Part of a webgraph: https://webgraphs.net/
