@@ -4,5 +4,7 @@
 - [Patricia Parkinson](https://patriciaparkinson.com/): Polymathic Metadesigner
 - [Ven Gist](https://vengi.st): Nomad Philosopher of Technology, Networks, and Systems
 - [OM Media Shop](https://media.theopenmachine.net/): Media shop of the Open Machine
+- [Webgraphs](https://webgraphs.net): P2P Curation and Discovery for the Open Web
+- [Crops Circle](https://crops-circle.tech): It's time to get out
 
 Part of a webgraph: https://webgraphs.net/
