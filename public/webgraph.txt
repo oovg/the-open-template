@@ -8,5 +8,7 @@
 - [Webgraphs](https://webgraphs.net): P2P Curation and Discovery for the Open Web
 - [Crops Circle](https://crops-circle.tech): It's time to get out
 - [Economic Space Agency](https://ecsa.io/): Distributing economic agency #systems
+- [Dynamical Systems Group](https://www.dynamicalsystemsgroup.com/): Helps organizations evaluate new technologies and designs, test them under realistic operating conditions, and integrate them with the tools they already use. #systems
+- [Antikythera](https://antikythera.org/): Antikythera Journal #research #writing
 
 Part of a webgraph: https://webgraphs.net/
